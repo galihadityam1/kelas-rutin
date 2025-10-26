@@ -1,0 +1,5 @@
+[rpc_endpoints]
+lisk-sepolia = "https://rpc.sepolia-api.lisk.com"
+
+[profile.default]
+chain_id = 4202
